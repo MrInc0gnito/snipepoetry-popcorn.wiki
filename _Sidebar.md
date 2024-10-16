@@ -1,1 +1,1 @@
-Latest Instance: [Open](schoolsplus.vercel.app)
+Latest Instance: [Open](https://schoolsplus.vercel.app)
