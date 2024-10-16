@@ -1,1 +1,1 @@
-Sup
+schoolsplus.vercel.app
